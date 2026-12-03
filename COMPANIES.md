@@ -1,6 +1,6 @@
-# 🏢 Complete A–Z Directory of 157 Marquee H-1B Sponsor Employers
+# 🏢 Complete A–Z Directory of 155 Marquee H-1B Sponsor Employers
 
-![Updated Daily](https://img.shields.io/badge/Updated-2026-12-03-brightgreen?style=flat-square) ![Open Roles](https://img.shields.io/badge/Live%20Roles-595%2C097-blue?style=flat-square) ![Official Portals](https://img.shields.io/badge/Employer%20Portals-18%2C922-gold?style=flat-square) ![H-1B Verified](https://img.shields.io/badge/US%20H--1B%20%2F%20OPT-DOL%20LCA%20Verified-orange?style=flat-square)
+![Updated Daily](https://img.shields.io/badge/Updated-2026--12--03-brightgreen?style=flat-square) ![Open Roles](https://img.shields.io/badge/Live%20Roles-595%2C097-blue?style=flat-square) ![Official Portals](https://img.shields.io/badge/Employer%20Portals-18%2C922-gold?style=flat-square) ![H-1B Verified](https://img.shields.io/badge/US%20H--1B%20%2F%20OPT-DOL%20LCA%20Verified-orange?style=flat-square)
 
 [← Back to Main README](./README.md) · [🎓 Internships →](./INTERNSHIPS.md) · [💼 New Grad →](./NEW_GRAD.md)
 
@@ -42,8 +42,6 @@
 | **Bloomberg** | 63 | 66 | +4 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/bloomberg/?utm_source=github&lang=en) |
 | **BMO Financial Group** | 187 | 378 | +251 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/bmo/?utm_source=github&lang=en) |
 | **BNY Mellon** | 983 | 1,579 | +110 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/bny-mellon/?utm_source=github&lang=en) |
-| **Boeing** | 488 | 599 | +330 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/boeing/?utm_source=github&lang=en) |
-| **Booz Allen Hamilton** | 333 | 409 | +167 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/booz-allen/?utm_source=github&lang=en) |
 | **Bosch Group** | 141 | 1,248 | +314 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/bosch/?utm_source=github&lang=en) |
 | **Brex** | 216 | 258 | +258 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/brex/?utm_source=github&lang=en) |
 | **Bridgewater Associates** | 22 | 23 | +6 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/bridgewater/?utm_source=github&lang=en) |
@@ -172,4 +170,4 @@
 | **WTW (Willis Towers Watson)** | 231 | 595 | +112 | [Browse Live Roles →](https://bulgebracketelites.com/jobs/wtw/?utm_source=github&lang=en) |
 
 ---
-*Auto-updated `2026-12-03 04:37 UTC` from official employer portals via [BBE CareerOS](https://bulgebracketelites.com/careeros/?utm_source=github&lang=en).*
+*Auto-updated `2026-12-03 04:39 UTC` from official employer portals via [BBE CareerOS](https://bulgebracketelites.com/careeros/?utm_source=github&lang=en).*
